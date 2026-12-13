@@ -1,0 +1,35 @@
+Data OK: 7 leads, 4 projects, 11 time entries, 5 invoices, 3 payments
+All checks passed!
+============================= test session starts =============================
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 26 items
+
+tests/test_app.py::test_dashboard_shows_demo_numbers PASSED              [  3%]
+tests/test_app.py::test_dashboard_moves_with_date PASSED                 [  7%]
+tests/test_app.py::test_dashboard_hides_numbers_when_data_is_bad PASSED  [ 11%]
+tests/test_ccenter.py::test_follow_up_order_and_days PASSED              [ 15%]
+tests/test_ccenter.py::test_closed_leads_never_need_follow_up PASSED     [ 19%]
+tests/test_ccenter.py::test_upcoming_outside_horizon_is_hidden PASSED    [ 23%]
+tests/test_ccenter.py::test_pipeline_weighted PASSED                     [ 26%]
+tests/test_ccenter.py::test_win_rate PASSED                              [ 30%]
+tests/test_ccenter.py::test_invoice_status PASSED                        [ 34%]
+tests/test_ccenter.py::test_money_summary PASSED                         [ 38%]
+tests/test_ccenter.py::test_ageing_moves_with_time PASSED                [ 42%]
+tests/test_ccenter.py::test_monthly_income PASSED                        [ 46%]
+tests/test_ccenter.py::test_future_payments_not_counted PASSED           [ 50%]
+tests/test_ccenter.py::test_project_hours_rate_and_flags PASSED          [ 53%]
+tests/test_ccenter.py::test_money_format_keeps_sen PASSED                [ 57%]
+tests/test_ccenter.py::test_rounding_is_half_up PASSED                   [ 61%]
+tests/test_ccenter.py::test_today_actions_count PASSED                   [ 65%]
+tests/test_ccenter.py::test_report_has_every_section PASSED              [ 69%]
+tests/test_ccenter.py::test_demo_data_is_marked_fictional PASSED         [ 73%]
+tests/test_ccenter.py::test_overpayment_is_caught PASSED                 [ 76%]
+tests/test_ccenter.py::test_unknown_references_are_caught PASSED         [ 80%]
+tests/test_ccenter.py::test_bad_values_are_caught PASSED                 [ 84%]
+tests/test_ccenter.py::test_too_many_decimals_and_early_payment PASSED   [ 88%]
+tests/test_ccenter.py::test_missing_file_and_column PASSED               [ 92%]
+tests/test_ccenter.py::test_cli_refuses_bad_data PASSED                  [ 96%]
+tests/test_ccenter.py::test_cli_today_and_report PASSED                  [100%]
+
+============================= 26 passed in 11.41s =============================

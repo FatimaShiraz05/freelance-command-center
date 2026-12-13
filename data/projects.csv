@@ -1,0 +1,5 @@
+id,client,title,budget_myr,quoted_hours,status,start,due
+P01,Teh Tarik Express,Daily sales report automation,1500,20,active,2026-12-02,2026-12-20
+P02,Glow Skin Studio,Booking reminder bot,900,12,active,2026-11-25,2026-12-10
+P03,Bistro Lima,Menu price scraper,600,8,done,2026-11-10,2026-11-20
+P04,Kedai Bunga Melati,Invoice tracker sheet,400,6,done,2026-10-28,2026-11-05

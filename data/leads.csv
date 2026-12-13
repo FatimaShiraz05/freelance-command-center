@@ -1,0 +1,8 @@
+id,contact,business,source,stage,value_myr,last_contact,next_follow_up
+L01,Aina (fictional),Kedai Bunga Melati,LinkedIn,proposal,1200,2026-12-08,2026-12-12
+L02,Daniel (fictional),Bistro Lima,Email,contacted,800,2026-12-10,2026-12-14
+L03,Priya (fictional),Glow Skin Studio,Fiverr,negotiation,2500,2026-12-11,2026-12-16
+L04,Hafiz (fictional),Bengkel Hafiz Motor,Referral,new,600,,
+L05,Mei (fictional),Teh Tarik Express,Upwork,won,1500,2026-12-01,
+L06,Arun (fictional),Arun Tuition Centre,Email,lost,900,2026-11-20,
+L07,Sara (fictional),Sara Bakes,LinkedIn,proposal,1000,2026-12-03,2026-12-05

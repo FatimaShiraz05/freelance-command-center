@@ -1,0 +1,12 @@
+project_id,date,hours,note
+P01,2026-12-03,4,Read sample sales files
+P01,2026-12-05,5,Report script
+P01,2026-12-09,6,Email step and tests
+P01,2026-12-12,3,Client changes
+P02,2026-11-26,5,Booking export
+P02,2026-12-01,6,Reminder rules
+P02,2026-12-08,4,WhatsApp template fixes
+P03,2026-11-12,3,Scraper
+P03,2026-11-15,4,Excel output
+P04,2026-10-29,2,Sheet layout
+P04,2026-11-02,3,Formulas and checks
