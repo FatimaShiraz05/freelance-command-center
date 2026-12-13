@@ -5,6 +5,8 @@
 One dashboard for a small freelance business: **who to follow up today, which invoices are late, and which projects are eating more hours than quoted.**
 It reads five plain CSV files (easy to keep in Excel or Google Sheets), checks them, and only then shows numbers.
 
+**Live demo:** https://freelance-command-center.streamlit.app
+
 ![Dashboard](docs/dashboard.png)
 
 > All leads, clients and amounts in `data/` are **fictional demo data**, set around 14 Dec 2026.
